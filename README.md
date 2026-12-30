@@ -22,6 +22,8 @@
 - **Facecam layouts:** webcam on top, gameplay below, ready for TikTok.
 - **Export:** the right settings for TikTok, Shorts and YouTube.
 
+**If you have any wishes or suggestions for improvement, please join our discord**
+
 Your videos stay on your PC. Nothing gets uploaded.
 
 ## Install
