@@ -9,6 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/downloads/Kohlrab1/Clutch-Download/Clutch-Setup.exe?displayAssetName=false&label=Downloads&color=7c6cf0" alt="Downloads">
   <img src="https://img.shields.io/github/v/release/Kohlrab1/Clutch-Download?label=Version&color=7c6cf0" alt="Version">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-All_rights_reserved-7c6cf0" alt="License: All rights reserved"></a>
 </p>
 
 ![Clutch](screenshot.png)
@@ -40,4 +41,8 @@ Questions, bugs and ideas are welcome on our [Discord](https://discord.gg/S7HgrR
 
 ---
 
-© Clutch. All rights reserved. This page only holds the finished program, not the source code. The licenses of the third-party parts are in the "Lizenzen" folder after installing.
+## License
+
+Clutch is free to use, also for monetized videos, and your videos belong to you. It is not open source: please do not re-upload, sell or change it. Full terms: [LICENSE](LICENSE).
+
+© 2026-2027 Kohlrab1. All rights reserved. This page only holds the finished program, not the source code. The licenses of the third-party parts are in the "Lizenzen" folder after installing.
