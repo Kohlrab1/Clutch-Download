@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Kohlrab1/Clutch-Download/releases/latest/download/Clutch-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-e02c49?style=for-the-badge" alt="Download for Windows"></a>
+  <a href="https://kohlrab1.github.io/Clutch-Download/"><img src="https://img.shields.io/badge/Website-7c6cf0?style=for-the-badge" alt="Website"></a>
   <a href="https://discord.gg/S7HgrRmemx"><img src="https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord"></a>
 </p>
 <p align="center">
